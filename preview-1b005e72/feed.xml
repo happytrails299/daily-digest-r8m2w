@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>M&amp;J preview (Jennifer only)</title>
+  <link>https://happytrails299.github.io/daily-digest-r8m2w/</link>
+  <description>Private previews of upcoming episodes, for Jennifer only.</description>
+  <language>en-gb</language>
+  <itunes:image href="https://happytrails299.github.io/daily-digest-r8m2w/cover.png"/>
+  <itunes:block>Yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+   <title>Preview: The Wolf and the Hummingbird, chapter one (west hardest for Itzel)</title>
+   <description>Chapter one, The water that listens. The west is hardest for Itzel, not for everyone, and it pulls her; Ek' comes from the west. For Jennifer only.</description>
+   <enclosure url="https://happytrails299.github.io/daily-digest-r8m2w/preview-1b005e72/ch1-draft5.mp3" length="13845069" type="audio/mpeg"/>
+   <guid isPermaLink="false">preview-ch1-draft5-202612272019</guid>
+   <pubDate>Sun, 27 Dec 2026 20:19:38 +0000</pubDate>
+   <itunes:duration>1152</itunes:duration>
+  </item>
+  <item>
+   <title>Preview: A Maya love reading, with the centre (Monday's Other side)</title>
+   <description>The Maya calendar and the path; Jennifer, Michael, and together; the centre and the colours; the buck. For Jennifer only.</description>
+   <enclosure url="https://happytrails299.github.io/daily-digest-r8m2w/preview-1b005e72/maya-reading3.mp3" length="8082189" type="audio/mpeg"/>
+   <guid isPermaLink="false">preview-maya-reading3-202612272141</guid>
+   <pubDate>Sun, 27 Dec 2026 21:41:24 +0000</pubDate>
+   <itunes:duration>672</itunes:duration>
+  </item>
+ </channel>
+</rss>
